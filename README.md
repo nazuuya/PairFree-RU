@@ -1,3 +1,5 @@
+🇷🇺 **[Русская версия README](README.ru.md)**
+
 # PairFree: open-source app for earbuds and headphones, on Android, Windows and Linux
 
 PairFree is a free, open-source app that controls wireless earbuds and headphones of many brands from one place, on **Android, Windows and Linux**. It
